@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wael-alobaidi.vercel.app/sitemap.xml
